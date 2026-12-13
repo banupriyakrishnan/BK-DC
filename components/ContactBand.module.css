@@ -1,0 +1,170 @@
+.band {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  padding-block: 48px;
+}
+
+.grid {
+  display: grid;
+  gap: 40px;
+}
+
+.list {
+  border-top: 1px solid var(--border);
+  margin-top: 24px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.rowBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.label {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.value {
+  display: inline-block;
+  padding-block: 6px;
+  margin-block: -6px;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  transition: color var(--transition);
+}
+
+.value:hover {
+  color: var(--accent);
+}
+
+.iconLink {
+  display: inline-grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  flex-shrink: 0;
+  transition: border-color var(--transition);
+}
+
+.iconLink:hover {
+  border-color: var(--accent);
+}
+
+.iconLink:focus-visible {
+  border-radius: 50%;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.actions > * {
+  flex: 1 1 140px;
+  padding-inline: 14px;
+}
+
+.qr {
+  padding: 28px 20px;
+  border-radius: 16px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.qrFrame {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 0 4px rgb(238 214 236 / 0.25);
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  line-height: 0;
+}
+
+.qrHeading {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.qrCaption {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .band {
+    padding-block: 64px;
+  }
+
+  .actions > * {
+    flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .qr {
+    padding: 32px;
+  }
+}
+
+/* Below the fold on phones: skip layout/paint until it nears the viewport. */
+.band {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+.whatsappCta {
+  width: 100%;
+  margin-top: 28px;
+  min-height: 52px;
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 640px) {
+  .whatsappCta {
+    width: auto;
+    min-width: 260px;
+  }
+}

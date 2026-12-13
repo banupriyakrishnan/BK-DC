@@ -1,0 +1,29 @@
+.fab {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 50;
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.4);
+  transition: background-color var(--transition);
+}
+
+.fab:hover {
+  background: var(--accent-hover);
+}
+
+.fab:focus-visible {
+  border-radius: 50%;
+}
+
+@media (min-width: 640px) {
+  .fab {
+    display: none;
+  }
+}

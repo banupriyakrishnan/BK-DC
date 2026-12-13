@@ -1,0 +1,59 @@
+.footer {
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
+  /* Leave room for the floating WhatsApp button on mobile */
+  padding-block: 32px 104px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 200px;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.monogram {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9375rem;
+  flex-shrink: 0;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.line {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.0625rem;
+}
+
+.signature {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 640px) {
+  .footer {
+    padding-block: 36px;
+  }
+
+  .text {
+    flex: 1;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+  }
+}
